@@ -1,0 +1,5 @@
+package com.example.layout_nav_state
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
